@@ -62,7 +62,7 @@ const Login: React.FC = () => {
               <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary-foreground/20">
                 ✓
               </div>
-              <span>Reed-Solomon parity for fault tolerance</span>
+              <span>PPCS Algorithm for data recovery</span>
             </div>
             <div className="flex items-center gap-3">
               <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary-foreground/20">
